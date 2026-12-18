@@ -1,0 +1,597 @@
+﻿<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PERKUSIR</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts: Plus Jakarta Sans & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <!-- link css -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Load Font Awesome untuk ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  </head>
+  <body class="antialiased selection:bg-perkusir-purple selection:text-white">
+    <!-- Navbar Responsif -->
+    <header class="sticky top-0 z-50 glass-card border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+        <!-- Logo PERKUSIR -->
+        <a href="#beranda" class="flex items-center gap-2.5 group">
+          <img src="./icon.svg" alt="Logo PERKUSIR" class="w-9 h-9 rounded-xl shadow-lg shadow-purple-500/20 group-hover:scale-105 transition-transform object-cover" />
+          <div class="leading-tight">
+            <span class="font-display font-bold text-lg tracking-wide text-white">PERKUSIR</span>
+            <span class="block text-[10px] text-sky-300 tracking-wider uppercase">VGA Sisir Club</span>
+          </div>
+        </a>
+
+        <!-- Menu Desktop -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
+          <a href="#kreator" class="hover:text-sky-300 transition-colors">Kreator</a>
+          <a href="#galeri" class="hover:text-sky-300 transition-colors">Galeri VGA Sisir</a>
+          <a href="#kamus" class="hover:text-sky-300 transition-colors">Kamus</a>
+          <a href="#faq" class="hover:text-sky-300 transition-colors">FAQ</a>
+          <a href="#dukungan" class="px-4 py-2 rounded-xl bg-gradient-to-r from-purple-600 to-sky-500 text-white font-semibold hover:opacity-90 transition-opacity shadow-md shadow-purple-600/25"> Dukung Kami </a>
+        </nav>
+
+        <!-- Tombol Menu Mobile -->
+        <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg text-gray-200 hover:bg-white/10 transition-colors" aria-label="Buka Menu">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+
+      <!-- Dropdown Menu Mobile -->
+      <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 pt-2 border-t border-white/10 bg-[#110f1f]/95">
+        <div class="flex flex-col gap-2 text-sm font-medium">
+          <a href="#kreator" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-white/10 text-gray-200">Kreator &amp; Host</a>
+          <a href="#galeri" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-white/10 text-gray-200">Galeri VGA Sisir</a>
+          <a href="#kamus" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-white/10 text-gray-200">Kamus &amp; Inside Joke</a>
+          <a href="#faq" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-white/10 text-gray-200">FAQ</a>
+          <a href="#dukungan" class="mobile-link mt-1 px-3 py-2.5 rounded-xl text-center bg-gradient-to-r from-purple-600 to-sky-500 text-white font-semibold">Dukung Kami</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="relative z-10">
+      <!-- Hero Section -->
+      <section id="beranda" class="relative overflow-hidden border-b border-white/10">
+        <div class="hero-banner-bg" aria-hidden="true">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Evgageforce8800gtxtopleft.jpg" alt="" />
+          <div class="hero-banner-overlay"></div>
+          <div class="hero-banner-bottom"></div>
+        </div>
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-20 md:pt-24 md:pb-28">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+            <div class="text-center lg:text-left">
+              <h1 class="font-display font-bold text-4xl sm:text-5xl md:text-6xl tracking-tight text-white max-w-2xl mx-auto lg:mx-0 leading-tight">
+                Bukan suhu rakit, bukan agen salon<br />
+                <span class="bg-gradient-to-r from-purple-400 via-sky-300 to-orange-300 bg-clip-text text-transparent"> Sirip boleh rapat, obrolan tetap ngalir.</span>
+              </h1>
+
+              <p class="mt-5 text-base sm:text-lg text-gray-300 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                Selamat datang di <strong class="text-white">PERKUSIR (Perkumpulan VGA Sisir)</strong>. Di sini nggak usah pusing soal teori berat kita cuma kumpul santai, becanda receh, dan nemenin
+                <span class="text-sky-300 font-semibold">Mas Bonbon</span> &amp; <span class="text-orange-300 font-semibold">Mas Baron</span> live stream sampai ngakak bareng.
+              </p>
+
+              <!-- Tombol Aksi -->
+              <div class="mt-8 flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-4">
+                <a
+                  href="#kreator"
+                  class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-purple-600 via-indigo-500 to-sky-500 text-white font-bold shadow-lg shadow-purple-600/30 hover:scale-[1.02] transition-transform flex items-center justify-center gap-2"
+                >
+                  <i class="fa-solid fa-users text-sm"></i>
+                  Lihat Host
+                </a>
+                <div class="relative w-full sm:w-auto">
+                  <button
+                    id="saweriaBtn"
+                    type="button"
+                    aria-haspopup="true"
+                    aria-expanded="false"
+                    class="w-full sm:w-auto px-7 py-3.5 rounded-2xl glass-card border border-amber-400/40 text-amber-200 font-bold hover:bg-white/10 hover:scale-[1.02] transition-all flex items-center justify-center gap-2"
+                  >
+                    <i class="fa-solid fa-hand-holding-heart text-sm"></i>
+                    Saweria
+                    <i class="fa-solid fa-chevron-down text-xs ml-1 opacity-80"></i>
+                  </button>
+                  <div id="saweriaMenu" class="hidden absolute left-0 right-0 sm:right-auto sm:min-w-[220px] mt-2 rounded-2xl border border-white/10 bg-[#1a1730]/95 backdrop-blur-md shadow-xl p-2 z-20">
+                    <p class="px-3 pt-2 pb-1 text-[11px] uppercase tracking-wider text-gray-400">Pilih tujuan Saweria</p>
+                    <a href="https://saweria.co/baronhimawan" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/10 text-gray-200 transition-colors">
+                      <span class="w-7 h-7 rounded-lg bg-orange-500/20 text-orange-300 flex items-center justify-center text-xs"><i class="fa-solid fa-user"></i></span>
+                      <span class="font-semibold">Mas Baron</span>
+                    </a>
+                    <a href="https://saweria.co/Boninofri" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/10 text-gray-200 transition-colors">
+                      <span class="w-7 h-7 rounded-lg bg-sky-500/20 text-sky-300 flex items-center justify-center text-xs"><i class="fa-solid fa-user"></i></span>
+                      <span class="font-semibold">Mas Bonbon</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Foto Mas Bonbon & Mas Baron -->
+            <div class="relative mx-auto w-full max-w-md lg:max-w-none">
+              <div class="absolute -top-6 -left-6 w-28 h-28 bg-sky-500/20 rounded-full blur-2xl"></div>
+              <div class="absolute -bottom-6 -right-6 w-28 h-28 bg-orange-500/20 rounded-full blur-2xl"></div>
+              <div class="relative grid grid-cols-2 gap-4 sm:gap-5 items-end">
+                <!-- Foto Mas Bonbon -->
+                <div class="group">
+                  <div class="relative rounded-3xl p-1 bg-gradient-to-br from-sky-400 via-purple-500 to-sky-600 shadow-xl shadow-sky-500/20">
+                    <div class="rounded-[22px] overflow-hidden bg-[#151326] aspect-[4/5]">
+                      <img src="./bonbon.jpeg" alt="Foto Mas Bonbon" class="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-300" loading="lazy" />
+                    </div>
+                    <div class="absolute left-3 right-3 bottom-3 glass-card rounded-2xl px-3 py-2.5 border border-sky-400/25">
+                      <p class="font-display font-bold text-white text-sm sm:text-base leading-tight">Mas Bonbon</p>
+                      <p class="text-[11px] text-sky-300 mt-0.5">Host PERKUSIR</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Foto Mas Baron -->
+                <div class="group mt-8">
+                  <div class="relative rounded-3xl p-1 bg-gradient-to-br from-orange-400 via-pink-500 to-purple-600 shadow-xl shadow-orange-500/20">
+                    <div class="rounded-[22px] overflow-hidden bg-[#151326] aspect-[4/5]">
+                      <img src="./baron.jpeg" alt="Foto Mas Baron" class="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-300" loading="lazy" />
+                    </div>
+                    <div class="absolute left-3 right-3 bottom-3 glass-card rounded-2xl px-3 py-2.5 border border-orange-400/25">
+                      <p class="font-display font-bold text-white text-sm sm:text-base leading-tight">Mas Baron</p>
+                      <p class="text-[11px] text-orange-300 mt-0.5">Host PERKUSIR</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- <p class="text-center text-xs text-gray-400 mt-4"><i class="fa-solid fa-camera mr-1 text-purple-300"></i>Ganti URL foto Mas Bonbon &amp; Mas Baron di bagian hero saat foto asli sudah siap.</p> -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2 Konten Kreator / Host -->
+      <section id="kreator" class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+        <div class="text-center mb-10">
+          <span class="text-sky-300 text-xs font-bold uppercase tracking-widest">Host Tongkrongan</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-1">Duo Penggerak PERKUSIR</h2>
+          <p class="text-gray-400 mt-2 max-w-xl mx-auto">Dua konten kreator yang hobi live ngobrol ngalor-ngidul. Jangan lupa mampir, follow, dan dukung mereka biar makin akrab!</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+          <!-- Kreator A: Mas Bonbon -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 hover:border-sky-400/40 transition-all group relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-sky-500/10 rounded-full blur-2xl -mr-10 -mt-10"></div>
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5 relative">
+              <div class="w-24 h-24 shrink-0 rounded-2xl bg-gradient-to-br from-sky-400 to-purple-600 p-1 shadow-lg animate-float">
+                <img src="./bonbon.jpeg" onerror="this.src = 'https://placehold.co/200x200/151326/ffffff?text=Bonbon'" alt="Avatar Mas Bonbon" class="w-full h-full object-cover rounded-xl" />
+              </div>
+              <div class="text-center sm:text-left">
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-300 text-xs font-semibold mb-1.5"><i class="fa-solid fa-microphone-lines"></i> Host #1 ? Tim Kalem</div>
+                <h3 class="font-display font-bold text-2xl text-white">Mas Bonbon</h3>
+                <p class="text-gray-300 text-sm mt-2 leading-relaxed">Pembawa suasana santai di PERKUSIR. Obrolannya ringan, gampang nyambung, dan bikin live terasa kayak nongkrong bareng teman sendiri.</p>
+                <p class="text-xs text-sky-200/80 mt-3 font-medium"><i class="fa-solid fa-heart mr-1"></i> Follow TikTok &amp; dukung lewat Saweria.</p>
+              </div>
+            </div>
+            <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-center sm:justify-start gap-3">
+              <a href="https://saweria.co/Boninofri" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-amber-400 text-slate-950 font-bold text-sm hover:bg-amber-300 transition-colors flex items-center gap-2">
+                <i class="fa-solid fa-hand-holding-heart"></i> Saweria
+              </a>
+              <a
+                href="https://www.tiktok.com/@bonnie_nofree"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-5 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white font-semibold text-sm hover:bg-white/15 transition-colors flex items-center gap-2"
+              >
+                <i class="fa-brands fa-tiktok"></i> TikTok
+              </a>
+            </div>
+          </div>
+
+          <!-- Kreator B: Mas Baron -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 hover:border-orange-400/40 transition-all group relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-orange-500/10 rounded-full blur-2xl -mr-10 -mt-10"></div>
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5 relative">
+              <div class="w-24 h-24 shrink-0 rounded-2xl bg-gradient-to-br from-orange-400 to-purple-600 p-1 shadow-lg animate-float" style="animation-delay: 1s">
+                <img src="./baron.jpeg" onerror="this.src = 'https://placehold.co/200x200/151326/ffffff?text=Baron'" alt="Avatar Mas Baron" class="w-full h-full object-cover rounded-xl" />
+              </div>
+              <div class="text-center sm:text-left">
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-orange-500/15 text-orange-300 text-xs font-semibold mb-1.5"><i class="fa-solid fa-fire"></i> Host #2 ? Tim Heboh</div>
+                <h3 class="font-display font-bold text-2xl text-white">Mas Baron</h3>
+                <p class="text-gray-300 text-sm mt-2 leading-relaxed">Pencair suasana dengan komentar spontan yang sering bikin satu tongkrongan ketawa. Pas ada Mas Baron, live jadi lebih rame dan nggak kaku.</p>
+                <p class="text-xs text-orange-200/80 mt-3 font-medium"><i class="fa-solid fa-heart mr-1"></i> Follow TikTok &amp; dukung lewat Saweria.</p>
+              </div>
+            </div>
+            <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-center sm:justify-start gap-3">
+              <a href="https://saweria.co/baronhimawan" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-amber-400 text-slate-950 font-bold text-sm hover:bg-amber-300 transition-colors flex items-center gap-2">
+                <i class="fa-solid fa-hand-holding-heart"></i> Saweria
+              </a>
+              <a
+                href="https://www.tiktok.com/@baronhimawan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-5 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white font-semibold text-sm hover:bg-white/15 transition-colors flex items-center gap-2"
+              >
+                <i class="fa-brands fa-tiktok"></i> TikTok
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Galeri VGA Sisir -->
+      <section id="galeri" class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+        <div class="text-center mb-10">
+          <span class="text-purple-300 text-xs font-bold uppercase tracking-widest">Arsip Jadul PERKUSIR</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-1">Galeri VGA Sisir Jadul</h2>
+          <p class="text-gray-400 mt-2 max-w-2xl mx-auto">Ini dia contoh <span class="text-white font-medium">VGA jadul</span> yang heatsink-nya rapat seperti sisir. Fokusnya cuma ke kartu VGA-nya saja, biar gampang dikenali.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <article class="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-sky-400/30 transition-all group">
+            <div class="relative aspect-[4/3] bg-slate-900 overflow-hidden">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/NVIDIA_GeForce_8800_Ultra.png/1280px-NVIDIA_GeForce_8800_Ultra.png"
+                alt="NVIDIA GeForce 8800 Ultra, VGA jadul dengan heatsink besar"
+                class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.classList.remove('hidden');
+                "
+              />
+              <div class="hidden absolute inset-0 flex items-center justify-center p-6 text-center bg-slate-800 text-gray-300 text-sm">Gambar tidak bisa dimuat. Coba refresh halaman.</div>
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur text-sky-200 text-[10px] font-bold uppercase tracking-wider border border-white/10">Jadul • 2007</div>
+            </div>
+            <div class="p-5">
+              <h3 class="font-display font-bold text-lg text-white">NVIDIA GeForce 8800 Ultra</h3>
+              <p class="text-sm text-gray-300 mt-2 leading-relaxed">VGA kelas atas era lawas dengan badan besar dan pendingin tebal. Bentuk heatsink-nya yang rapat inilah yang bikin disebut "sisir".</p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-purple-400/30 transition-all group">
+            <div class="relative aspect-[4/3] bg-slate-900 overflow-hidden">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/0/03/Evgageforce8800gtxtopleft.jpg"
+                alt="EVGA GeForce 8800 GTX tampak atas"
+                class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.classList.remove('hidden');
+                "
+              />
+              <div class="hidden absolute inset-0 flex items-center justify-center p-6 text-center bg-slate-800 text-gray-300 text-sm">Gambar tidak bisa dimuat. Coba refresh halaman.</div>
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur text-purple-200 text-[10px] font-bold uppercase tracking-wider border border-white/10">Jadul • 2006</div>
+            </div>
+            <div class="p-5">
+              <h3 class="font-display font-bold text-lg text-white">EVGA GeForce 8800 GTX</h3>
+              <p class="text-sm text-gray-300 mt-2 leading-relaxed">Contoh VGA sisir legendaris. Shroud besar menutup heatsink bersirip rapat di bawahnya, khas VGA high-end zaman dulu.</p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-orange-400/30 transition-all group">
+            <div class="relative aspect-[4/3] bg-slate-900 overflow-hidden">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Evgageforce8800gtxunder2.jpg"
+                alt="Bagian bawah EVGA GeForce 8800 GTX memperlihatkan sirip heatsink rapat"
+                class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.classList.remove('hidden');
+                "
+              />
+              <div class="hidden absolute inset-0 flex items-center justify-center p-6 text-center bg-slate-800 text-gray-300 text-sm">Gambar tidak bisa dimuat. Coba refresh halaman.</div>
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur text-orange-200 text-[10px] font-bold uppercase tracking-wider border border-white/10">Sisirnya Kelihatan</div>
+            </div>
+            <div class="p-5">
+              <h3 class="font-display font-bold text-lg text-white">8800 GTX (Tampak Bawah)</h3>
+              <p class="text-sm text-gray-300 mt-2 leading-relaxed">Dari bawah, barisan sirip alumunium yang rapat terlihat jelas. Nah, susunan sirip seperti ini yang mirip sisir.</p>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-emerald-400/30 transition-all group">
+            <div class="relative aspect-[4/3] bg-slate-900 overflow-hidden">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/PNY_XLR8_8800GTS_640MB.jpg/1280px-PNY_XLR8_8800GTS_640MB.jpg"
+                alt="PNY XLR8 GeForce 8800 GTS 640MB"
+                class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.classList.remove('hidden');
+                "
+              />
+              <div class="hidden absolute inset-0 flex items-center justify-center p-6 text-center bg-slate-800 text-gray-300 text-sm">Gambar tidak bisa dimuat. Coba refresh halaman.</div>
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur text-emerald-200 text-[10px] font-bold uppercase tracking-wider border border-white/10">Jadul • 2006</div>
+            </div>
+            <div class="p-5">
+              <h3 class="font-display font-bold text-lg text-white">PNY GeForce 8800 GTS 640MB</h3>
+              <p class="text-sm text-gray-300 mt-2 leading-relaxed">Satu lagi keluarga 8800 yang ikonik. Pendinginnya panjang dan penuh sirip, cocok banget jadi contoh VGA sisir.</p>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-pink-400/30 transition-all group">
+            <div class="relative aspect-[4/3] bg-slate-900 overflow-hidden">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/NVIDIA_GeForce_7950_GX2.png/1280px-NVIDIA_GeForce_7950_GX2.png"
+                alt="NVIDIA GeForce 7950 GX2 kartu grafis dual GPU jadul"
+                class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.classList.remove('hidden');
+                "
+              />
+              <div class="hidden absolute inset-0 flex items-center justify-center p-6 text-center bg-slate-800 text-gray-300 text-sm">Gambar tidak bisa dimuat. Coba refresh halaman.</div>
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur text-pink-200 text-[10px] font-bold uppercase tracking-wider border border-white/10">Jadul • 2006</div>
+            </div>
+            <div class="p-5">
+              <h3 class="font-display font-bold text-lg text-white">NVIDIA GeForce 7950 GX2</h3>
+              <p class="text-sm text-gray-300 mt-2 leading-relaxed">VGA jadul dual-GPU yang badannya panjang dan tebal. Heatsink besar dengan sirip rapat jadi ciri khas kartu era ini.</p>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-yellow-400/30 transition-all group">
+            <div class="relative aspect-[4/3] bg-slate-900 overflow-hidden">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/9/9e/NVIDIA_GeForce_6600_GT_Personal_Cinema.jpg"
+                alt="NVIDIA GeForce 6600 GT Personal Cinema kartu VGA jadul"
+                class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.classList.remove('hidden');
+                "
+              />
+              <div class="hidden absolute inset-0 flex items-center justify-center p-6 text-center bg-slate-800 text-gray-300 text-sm">Gambar tidak bisa dimuat. Coba refresh halaman.</div>
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur text-yellow-200 text-[10px] font-bold uppercase tracking-wider border border-white/10">Jadul • 2004</div>
+            </div>
+            <div class="p-5">
+              <h3 class="font-display font-bold text-lg text-white">GeForce 6600 GT (Personal Cinema)</h3>
+              <p class="text-sm text-gray-300 mt-2 leading-relaxed">VGA jadul yang juga populer di masanya. Heatsink fin-nya rapat dan gampang dikenali sebagai "sisir" ala tongkrongan PERKUSIR.</p>
+            </div>
+          </article>
+        </div>
+        <p class="text-xs text-gray-500 mt-5 text-center">Sumber foto: Wikimedia Commons (lisensi terbuka).</p>
+      </section>
+
+      <!-- Section Kamus & Inside Joke PERKUSIR -->
+      <section id="kamus" class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+        <div class="text-center mb-10">
+          <span class="text-orange-300 text-xs font-bold uppercase tracking-widest">Biar Langsung Nyambung</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-1">Kamus &amp; Inside Joke PERKUSIR</h2>
+          <p class="text-gray-400 mt-2 max-w-xl mx-auto">Baru pertama kali mampir? Tenang, ini beberapa istilah receh yang sering banget lewat pas live.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="glass-card rounded-2xl p-5 hover:-translate-y-1 transition-transform">
+            <div class="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-300 flex items-center justify-center text-lg mb-3">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <h3 class="font-bold text-white text-lg">VGA Sisir</h3>
+            <p class="text-gray-300 text-sm mt-1.5 leading-relaxed">Julukan buat heatsink/sirip pendingin yang rapat kayak sisir. Akhirnya jadi simbol persatuan kita yang selalu rapat pas live!</p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-5 hover:-translate-y-1 transition-transform">
+            <div class="w-10 h-10 rounded-xl bg-sky-500/20 text-sky-300 flex items-center justify-center text-lg mb-3">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <h3 class="font-bold text-white text-lg">Pasukan Rapat</h3>
+            <p class="text-gray-300 text-sm mt-1.5 leading-relaxed">Panggilan sayang buat followers setia yang selalu hadir dari awal live sampai tombol <em>end stream</em> dipencet.</p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-5 hover:-translate-y-1 transition-transform">
+            <div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-300 flex items-center justify-center text-lg mb-3">
+              <i class="fa-solid fa-temperature-high"></i>
+            </div>
+            <h3 class="font-bold text-white text-lg">Overheat Tipis</h3>
+            <p class="text-gray-300 text-sm mt-1.5 leading-relaxed">Kondisi pas topik obrolan di kolom komentar udah kelewat ngawur dan bikin kedua host ketawa nggak berhenti-berhenti.</p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-5 hover:-translate-y-1 transition-transform">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-lg mb-3">
+              <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <h3 class="font-bold text-white text-lg">Izin Seruput</h3>
+            <p class="text-gray-300 text-sm mt-1.5 leading-relaxed">Kode wajib di kolom chat kalau kamu baru datang sambil bawa kopi, teh, atau camilan buat nemenin nonton live.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Acak Quotes / Pantun Receh PERKUSIR -->
+      <section class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 text-center border border-sky-400/20 relative overflow-hidden">
+          <span class="text-sky-300 text-xs font-bold uppercase tracking-widest">Hiburan Kilat</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mt-1 mb-5">Quotes &amp; Pantun Receh Hari Ini</h2>
+
+          <div class="bg-black/35 rounded-2xl p-6 border border-white/10 min-h-[110px] flex items-center justify-center">
+            <p id="quoteDisplay" class="text-base sm:text-lg text-gray-100 font-medium italic leading-relaxed whitespace-pre-line">
+              "Beli sisir di pasar pagi, jangan lupa bawa uang pas. Walau heatsink rapat sekali, yang penting hati tetap luas."
+            </p>
+          </div>
+
+          <button id="randomQuoteBtn" class="mt-6 px-6 py-3 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/40 text-sky-200 font-bold text-sm transition-all inline-flex items-center gap-2">
+            <i class="fa-solid fa-shuffle"></i>
+            Acak Quotes / Pantun Lain
+          </button>
+        </div>
+      </section>
+
+      <!-- Section FAQ Lucu -->
+      <section id="faq" class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+        <div class="text-center mb-10">
+          <span class="text-amber-300 text-xs font-bold uppercase tracking-widest">Biar Nggak Nyasar, Tapi Tetap Ngakak</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-1">FAQ Tongkrongan PERKUSIR</h2>
+          <p class="text-gray-400 mt-2 max-w-2xl mx-auto">Pertanyaan yang sering mampir. Jawabannya serius... tapi niatnya tetap bikin senyum.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- FAQ Mas Baron -->
+          <div class="glass-card rounded-3xl p-6 sm:p-7 border border-orange-400/20">
+            <div class="flex items-center gap-3 mb-5">
+              <img src="./baron.jpeg" alt="Mas Baron" class="w-12 h-12 rounded-xl object-cover border border-orange-400/30" />
+              <div>
+                <p class="font-display font-bold text-white text-lg leading-tight">FAQ Mas Baron</p>
+                <p class="text-xs text-orange-300">Tim Heboh, tapi tetap ramah</p>
+              </div>
+            </div>
+            <div class="space-y-3">
+              <details class="bg-black/25 border border-white/10 rounded-2xl p-4 group">
+                <summary class="cursor-pointer list-none font-semibold text-white flex items-center justify-between gap-3">Gimana cara sawer Mas Baron? <i class="fa-solid fa-chevron-down text-xs text-orange-300 group-open:rotate-180 transition-transform"></i></summary>
+                <p class="text-sm text-gray-300 mt-3 leading-relaxed">Klik tombol <span class="text-amber-300 font-medium">Saweria</span> di atas, lalu pilih <span class="text-orange-300 font-medium">Mas Baron</span>. Nominal bebas, yang penting ikhlas dan dompet tetap selamat. Hati hangat, saldo jangan sampai kaget.</p>
+              </details>
+              <details class="bg-black/25 border border-white/10 rounded-2xl p-4 group">
+                <summary class="cursor-pointer list-none font-semibold text-white flex items-center justify-between gap-3">Bisa konsultasi ke Mas Baron? <i class="fa-solid fa-chevron-down text-xs text-orange-300 group-open:rotate-180 transition-transform"></i></summary>
+                <p class="text-sm text-gray-300 mt-3 leading-relaxed">Bisa banget. Paling enak lewat <span class="text-sky-300 font-medium">Discord</span> (biar obrolannya rapi) atau DM <a href="https://www.tiktok.com/@baronhimawan" target="_blank" rel="noopener noreferrer" class="text-orange-300 underline decoration-dotted">TikTok @baronhimawan</a>. Pertanyaan berat boleh, asal jangan bikin Mas Baron mikir sambil megang dahi terlalu lama.</p>
+              </details>
+              <details class="bg-black/25 border border-white/10 rounded-2xl p-4 group">
+                <summary class="cursor-pointer list-none font-semibold text-white flex items-center justify-between gap-3">Topik ngobrolnya boleh apa aja? <i class="fa-solid fa-chevron-down text-xs text-orange-300 group-open:rotate-180 transition-transform"></i></summary>
+                <p class="text-sm text-gray-300 mt-3 leading-relaxed">Dari VGA sisir, PC ngelag, sampai hidup yang kadang buffering. Semua boleh, yang penting sopan. Kita nongkrong buat ketawa bareng, bukan buat adu siapa yang paling keras suaranya.</p>
+              </details>
+            </div>
+          </div>
+
+          <!-- FAQ Mas Bonbon -->
+          <div class="glass-card rounded-3xl p-6 sm:p-7 border border-sky-400/20">
+            <div class="flex items-center gap-3 mb-5">
+              <img src="./bonbon.jpeg" alt="Mas Bonbon" class="w-12 h-12 rounded-xl object-cover border border-sky-400/30" />
+              <div>
+                <p class="font-display font-bold text-white text-lg leading-tight">FAQ Mas Bonbon</p>
+                <p class="text-xs text-sky-300">Tim Kalem, penjawab santai</p>
+              </div>
+            </div>
+            <div class="space-y-3">
+              <details class="bg-black/25 border border-white/10 rounded-2xl p-4 group">
+                <summary class="cursor-pointer list-none font-semibold text-white flex items-center justify-between gap-3">Gimana cara gabung Discord PERKUSIR? <i class="fa-solid fa-chevron-down text-xs text-sky-300 group-open:rotate-180 transition-transform"></i></summary>
+                <p class="text-sm text-gray-300 mt-3 leading-relaxed">Scroll ke bawah lalu klik link <span class="text-indigo-300 font-medium">Discord</span> di footer. Begitu masuk, langsung boleh nyapa. Nggak wajib bawa pantun, tapi kalau bawa, peluang disukai satu tongkrongan naik 12% (hasil riset kedai kopi).</p>
+              </details>
+              <details class="bg-black/25 border border-white/10 rounded-2xl p-4 group">
+                <summary class="cursor-pointer list-none font-semibold text-white flex items-center justify-between gap-3">Mau konsultasi lewat mana enaknya? <i class="fa-solid fa-chevron-down text-xs text-sky-300 group-open:rotate-180 transition-transform"></i></summary>
+                <p class="text-sm text-gray-300 mt-3 leading-relaxed">Bisa lewat <span class="text-indigo-300 font-medium">Discord</span> buat obrolan lebih panjang, atau DM <a href="https://www.tiktok.com/@bonnie_nofree" target="_blank" rel="noopener noreferrer" class="text-sky-300 underline decoration-dotted">TikTok @bonnie_nofree</a> buat yang singkat. Santai aja, kita jawab pakai bahasa manusia, bukan bahasa motherboard.</p>
+              </details>
+              <details class="bg-black/25 border border-white/10 rounded-2xl p-4 group">
+                <summary class="cursor-pointer list-none font-semibold text-white flex items-center justify-between gap-3">Kalau cuma mau nimbrung boleh? <i class="fa-solid fa-chevron-down text-xs text-sky-300 group-open:rotate-180 transition-transform"></i></summary>
+                <p class="text-sm text-gray-300 mt-3 leading-relaxed">Justru boleh banget. Duduk manis, ketik "izin seruput", dan ikut ketawa. Di sini semua level pengalaman diterima — dari yang hafal spesifikasi sampai yang taunya VGA itu "yang bikin gambar muncul".</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Dukungan / Link -->
+      <section id="dukungan" class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-20">
+        <div class="rounded-3xl p-6 sm:p-12 bg-gradient-to-br from-purple-900/50 via-[#151326] to-sky-900/40 border border-white/15">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+            <div>
+              <span class="text-purple-300 text-xs font-bold uppercase tracking-widest">Support Kreator PERKUSIR</span>
+              <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-1">Dukung Mas Bonbon &amp; Mas Baron</h2>
+              <p class="text-gray-300 mt-3 leading-relaxed">Kalau suka dengan konten dan vibes nongkrong di PERKUSIR, kamu bisa dukung lewat Saweria atau follow TikTok mereka biar makin semangat bikin live.</p>
+
+              <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="glass-card rounded-2xl p-4 border border-sky-400/20">
+                  <p class="font-bold text-white mb-3 flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-sky-500/20 text-sky-300 flex items-center justify-center text-sm"><i class="fa-solid fa-user"></i></span> Mas Bonbon
+                  </p>
+                  <div class="flex flex-col gap-2">
+                    <a
+                      href="https://saweria.co/Boninofri"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm transition-colors flex items-center justify-center gap-2"
+                    >
+                      <i class="fa-solid fa-hand-holding-heart"></i> Saweria
+                    </a>
+                    <a
+                      href="https://www.tiktok.com/@bonnie_nofree"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/10 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2"
+                    >
+                      <i class="fa-brands fa-tiktok"></i> TikTok
+                    </a>
+                  </div>
+                </div>
+                <div class="glass-card rounded-2xl p-4 border border-orange-400/20">
+                  <p class="font-bold text-white mb-3 flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-orange-500/20 text-orange-300 flex items-center justify-center text-sm"><i class="fa-solid fa-user"></i></span> Mas Baron
+                  </p>
+                  <div class="flex flex-col gap-2">
+                    <a
+                      href="https://saweria.co/baronhimawan"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm transition-colors flex items-center justify-center gap-2"
+                    >
+                      <i class="fa-solid fa-hand-holding-heart"></i> Saweria
+                    </a>
+                    <a
+                      href="https://www.tiktok.com/@baronhimawan"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/10 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2"
+                    >
+                      <i class="fa-brands fa-tiktok"></i> TikTok
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Aturan Santai Tongkrongan -->
+            <div class="bg-black/35 rounded-2xl p-6 border border-white/10">
+              <h3 class="font-display font-bold text-lg text-white mb-4 flex items-center gap-2"><i class="fa-solid fa-handshake text-orange-300"></i> Aturan Santai Tongkrongan</h3>
+              <ul class="space-y-3 text-sm text-gray-300">
+                <li class="flex items-start gap-3">
+                  <span class="w-5 h-5 rounded-full bg-purple-500/25 text-purple-300 flex items-center justify-center text-xs shrink-0 mt-0.5">1</span>
+                  <span><strong class="text-white">Bebas bercanda, jangan baper.</strong> Yang penting tetap sopan dan menghargai sesama anggota.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-5 h-5 rounded-full bg-sky-500/25 text-sky-300 flex items-center justify-center text-xs shrink-0 mt-0.5">2</span>
+                  <span><strong class="text-white">Nggak perlu sok jago teknis.</strong> Di sini tempat kumpul akrab, bukan ajang debat spesifikasi.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-5 h-5 rounded-full bg-orange-500/25 text-orange-300 flex items-center justify-center text-xs shrink-0 mt-0.5">3</span>
+                  <span><strong class="text-white">Anti spam &amp; promosi liar.</strong> Biar obrolan tetap nyaman dan enak dibaca semuanya.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-[#08070f] relative z-10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-5 text-sm text-gray-400">
+        <div class="flex items-center gap-2">
+          <img src="./icon.svg" alt="Logo PERKUSIR" class="w-7 h-7 rounded-lg" />
+          <span class="font-display font-bold text-white">PERKUSIR</span>
+          <span class="hidden sm:inline">Perkumpulan VGA Sisir</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a href="https://discord.gg/perkusir" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-500/20 border border-indigo-400/30 text-indigo-200 font-semibold hover:bg-indigo-500/30 transition-colors">
+            <i class="fa-brands fa-discord"></i>
+            Gabung Discord
+          </a>
+        </div>
+
+        <p class="text-center md:text-right">Dibuat santai untuk meramaikan live <span class="text-sky-300">Mas Bonbon</span> &amp; <span class="text-orange-300">Mas Baron</span>.</p>
+      </div>
+    </footer>
+  </body>
+  <script src="script.js"></script>
+</html>
